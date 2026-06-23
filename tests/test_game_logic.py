@@ -1,3 +1,8 @@
+import os
+import sys
+
+sys.path.append(os.path.dirname(os.path.dirname(__file__)))
+
 from logic_utils import get_range_for_difficulty, parse_guess, check_guess, update_score
 
 
