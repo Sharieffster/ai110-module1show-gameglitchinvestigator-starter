@@ -27,13 +27,13 @@ def test_parse_guess_invalid_text():
 def test_check_guess_too_high():
     outcome, message = check_guess(60, 50)
     assert outcome == "Too High"
-    assert "HIGHER" in message
+    assert "LOWER" in message
 
 
 def test_check_guess_too_low():
     outcome, message = check_guess(40, 50)
     assert outcome == "Too Low"
-    assert "LOWER" in message
+    assert "HIGHER" in message
 
 
 def test_check_guess_win():
